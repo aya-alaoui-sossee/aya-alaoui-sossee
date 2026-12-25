@@ -2,7 +2,7 @@
 
 **Ph.D. Researcher in Computational Pathology & Trustworthy AI Biomarkers in Oncology**  
 📍 Faculty of Science, Mohammed V University (Rabat, Morocco) · Data Scientist (part-time, remote) at **DataPathology**  
-🌐 **Website:** [aya-alaoui-sossee.github.io](https://aya-alaoui-sossee.github.io) · 💼 **LinkedIn:** [linkedin.com/in/aya-alaoui-sosse](https://www.linkedin.com/in/aya-alaoui-soss%C3%A9) · ✉️ [aya.alaouisossee@gmail.com](mailto:aya.alaouisossee@gmail.com)
+🌐 **Website:** [aya-alaoui-sossee.github.io](https://aya-alaoui-sossee.github.io) · 📄 **CV:** [PDF](https://aya-alaoui-sossee.github.io/Aya_Alaoui_Sosse_CV.pdf) · 💼 **LinkedIn:** [linkedin.com/in/aya-alaoui-sosse](https://www.linkedin.com/in/aya-alaoui-soss%C3%A9) · ✉️ [aya.alaouisossee@gmail.com](mailto:aya.alaouisossee@gmail.com)
 
 ---
 
